@@ -1,0 +1,2 @@
+SECTIONS { . = 0x08DA3C00; .text : { *(.text.entry) *(.text*) } .data ALIGN(16) : { *(.rodata*) *(.data*) *(.lit*) *(.sdata*) *(.sbss*) *(.bss*) *(COMMON) }
+ /DISCARD/ : { *(.reginfo) *(.MIPS.*) *(.pdr) *(.comment) *(.gnu.attributes) *(.mdebug*) *(.eh_frame) *(.note*) } }
