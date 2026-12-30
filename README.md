@@ -2,6 +2,35 @@
 
 Plays **your own copy** of GTA: Chinatown Wars from behind the player instead of from above, with 3D people made from the game's original pictures.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="images/original-view.jpg" alt="Original view"><br>Original view</td>
+    <td width="50%" align="center"><img src="images/behind-view.jpg" alt="The same place with CTW 3D"><br>The same place with CTW 3D</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="images/first-person.jpg" alt="First person"><br>First person</td>
+    <td width="50%" align="center"><img src="images/first-person-car.jpg" alt="First person in a car"><br>First person in a car</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="images/look-around.jpg" alt="Looking around with the D-pad"><br>Looking around with the D-pad</td>
+    <td width="50%" align="center"><img src="images/night.jpg" alt="Night"><br>Night</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="images/driving.jpg" alt="Driving"><br>Driving</td>
+    <td width="50%" align="center"><img src="images/chinatown-1.jpg" alt="Driving through Chinatown"><br>Driving through Chinatown</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="images/chinatown-2.jpg" alt="Driving through Chinatown"><br>Driving through Chinatown</td>
+    <td width="50%" align="center"><img src="images/chinatown-3.jpg" alt="Driving through Chinatown"><br>Driving through Chinatown</td>
+  </tr>
+</table>
+
+Taken in PPSSPP, at a higher resolution than a real PSP.
+
+## What it does
+
 - Third-person camera behind the player, on foot and in cars
 - Look around with the D-pad
 - First-person view, on foot and in vehicles, with slow, steady turning
