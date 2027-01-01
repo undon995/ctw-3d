@@ -1,0 +1,17 @@
+/nologo /optimize /target:winexe /codepage:65001 /out:CTW3D.exe
+/resource:app\parts\moves.txt,moves.txt
+/resource:app\parts\mixed.txt,mixed.txt
+/resource:app\parts\swim.bin,swim
+/resource:app\parts\head.bin,head
+/resource:app\parts\shared.txt,shared.txt
+/resource:app\parts\recipe-1000.txt,1.recipe
+/resource:app\parts\hook-1000.bin,1.hook
+/resource:app\parts\recipe-2000.txt,2.recipe
+/resource:app\parts\hook-2000.bin,2.hook
+/resource:app\parts\npc.bin,npc
+/resource:app\parts\npc1.bin,npc1
+/resource:app\parts\guns.bin,guns
+/resource:app\parts\guns1.bin,guns1
+/resource:app\parts\big.bin,big
+app\Engine.cs app\Gta3.cs app\Body.cs app\Sheet.cs app\People.cs app\City.cs app\Far.cs app\Small.cs app\Window.cs
+/r:System.Drawing.dll
