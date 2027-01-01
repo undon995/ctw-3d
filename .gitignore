@@ -2,12 +2,8 @@
 *.ISO
 *.cso
 *.elf
-*.BIN
 *.prx
 *.o
-work/
-!data/hook.bin
+ctw3d-files.bin
+ULUS10490_EBOOT.BIN
 __pycache__/
-src/person.h
-src/poses.h
-src/face.h
