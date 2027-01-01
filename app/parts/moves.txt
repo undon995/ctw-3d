@@ -1,0 +1,42 @@
+keys 152768
+steps 183856
+move walk walk_player 0 18 1 0.0 0.0
+move run run_player 18 12 1 0.0 0.0
+move sprint sprint_civi 30 10 1 0.0 0.0
+move fight FIGHTIDLE 40 8 1 0.0 0.0
+move idle idle_stance 76 10 1 0.0 0.0
+move getin_l CAR_getin_LHS 86 10 0 0.0 0.0
+move getin_r CAR_getin_RHS 96 10 0 0.0 0.0
+move open_l CAR_open_LHS 106 12 0 0.0 0.0
+move open_r CAR_open_RHS 118 12 0 0.0 0.0
+move out_l CAR_getout_LHS 130 10 0 0.0 0.0
+move out_r CAR_getout_RHS 140 10 0 0.0 0.0
+move pull_l CAR_pullout_LHS 150 14 0 0.0 0.0
+move pull_r CAR_pullout_RHS 164 14 0 0.0 0.0
+move sit CAR_sit 178 1 0 0.0 0.0
+move pistol WEAPON_hgun_body 179 6 0 0.36666666666666664 0.6
+move rifle WEAPON_AK_body 185 5 0 0.4666666666666667 0.5666666666666667
+move launch JUMP_launch 190 3 0 0.0 0.0
+move glide JUMP_glide 193 7 0 0.0 0.0
+move land JUMP_land 200 4 0 0.0 0.0
+move bat WEAPON_bat_h 204 14 0 0.0 0.0
+move punch FIGHTpunch 218 7 0 0.0 0.0
+move punch2 FIGHTppunch 225 7 0 0.0 0.0
+street 0 0 18
+street 1 18 12
+street 2 30 10
+street 3 40 8
+street 6 76 10
+street 7 86 10
+street 8 96 10
+street 9 106 12
+street 10 118 12
+street 11 130 10
+street 13 150 14
+street 16 179 6
+street 17 185 5
+street 21 204 14
+street 22 218 7
+street 23 225 7
+swim 48
+up -1 0 1 2 2 4 5 2 7 8 0 10 11 0 13 14
